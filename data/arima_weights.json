@@ -1,0 +1,1134 @@
+{
+  "metadata": {
+    "model_type": "ARIMA(1,1,1)",
+    "training_date": "2025-12-04T05:06:17.320828",
+    "data_source": "EIA-860 + EIA-923 Combined",
+    "training_period": "2013-2024",
+    "total_states": 51,
+    "successful_arima": 51
+  },
+  "weights": {
+    "AK": {
+      "ar_params": [
+        0.8318988760386744
+      ],
+      "ma_params": [
+        -0.3447827498916693
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        3077.099999999998,
+        3075.2999999999984,
+        3107.3999999999987
+      ],
+      "last_year": 2024,
+      "last_capacity": 3107.3999999999987,
+      "last_renewable": 22.702368421052636,
+      "renewable_slope": 0.07383779539062858,
+      "aic": 128.33706581934638,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 47.05454545454557
+    },
+    "AL": {
+      "ar_params": [
+        -0.567009441439096
+      ],
+      "ma_params": [
+        0.5721965099153571
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        30514.9,
+        32773.0,
+        32810.4
+      ],
+      "last_year": 2024,
+      "last_capacity": 32810.4,
+      "last_renewable": 44.03779220779221,
+      "renewable_slope": 1.094344746162928,
+      "aic": 190.2012330337737,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -208.30000000000027
+    },
+    "AR": {
+      "ar_params": [
+        0.29455406826233754
+      ],
+      "ma_params": [
+        0.08251014286613478
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        16572.099999999995,
+        17060.099999999995,
+        17922.299999999996
+      ],
+      "last_year": 2024,
+      "last_capacity": 17922.299999999996,
+      "last_renewable": 70.14133928571428,
+      "renewable_slope": 3.2359895218417942,
+      "aic": 161.33972812192226,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 142.23636363636385
+    },
+    "AZ": {
+      "ar_params": [
+        -0.9505694950368391
+      ],
+      "ma_params": [
+        0.9986276259943151
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        31308.800000000003,
+        33107.6,
+        36344.9
+      ],
+      "last_year": 2024,
+      "last_capacity": 36344.9,
+      "last_renewable": 66.04381502890173,
+      "renewable_slope": 0.8134468208092485,
+      "aic": 193.32205666481923,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 438.5454545454555
+    },
+    "CA": {
+      "ar_params": [
+        0.9999845316733185
+      ],
+      "ma_params": [
+        -0.9990103052251926
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        91052.9,
+        95526.70000000001,
+        101974.80000000002
+      ],
+      "last_year": 2024,
+      "last_capacity": 101974.80000000002,
+      "last_renewable": 68.81755865921787,
+      "renewable_slope": 0.8369620954056161,
+      "aic": 207.70945723596088,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 2088.7
+    },
+    "CO": {
+      "ar_params": [
+        0.9999354302737078
+      ],
+      "ma_params": [
+        -0.9960097496377378
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        19821.3,
+        21369.999999999996,
+        21646.69999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 21646.69999999999,
+      "last_renewable": 80.57468646864686,
+      "renewable_slope": 1.8895431125846387,
+      "aic": 175.41588629966364,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 467.445454545454
+    },
+    "CT": {
+      "ar_params": [
+        -0.640435699369831
+      ],
+      "ma_params": [
+        0.9992564735653088
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        10849.799999999997,
+        10778.599999999997,
+        10827.899999999996
+      ],
+      "last_year": 2024,
+      "last_capacity": 10827.899999999996,
+      "last_renewable": 53.15964912280701,
+      "renewable_slope": 3.1589038005212586,
+      "aic": 165.9351271238645,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 94.62727272727237
+    },
+    "DC": {
+      "ar_params": [
+        0.9999957007232445
+      ],
+      "ma_params": [
+        -0.9971856918732201
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        55.50000000000001,
+        56.60000000000001,
+        66.20000000000002
+      ],
+      "last_year": 2024,
+      "last_capacity": 66.20000000000002,
+      "last_renewable": 78.94736842105263,
+      "renewable_slope": 7.177033492822966,
+      "aic": 75.04331888675696,
+      "r_squared": 0.865064815444721,
+      "n_observations": 12,
+      "capacity_trend": 5.036363636363638
+    },
+    "DE": {
+      "ar_params": [
+        0.9999896417314305
+      ],
+      "ma_params": [
+        -0.9999302982934343
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        3440.9999999999995,
+        3440.9999999999995,
+        3448.6999999999994
+      ],
+      "last_year": 2024,
+      "last_capacity": 3448.6999999999994,
+      "last_renewable": 48.484848484848484,
+      "renewable_slope": 1.810310901219992,
+      "aic": 143.70563869963883,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 1.0272727272727025
+    },
+    "FL": {
+      "ar_params": [
+        0.9999789326986335
+      ],
+      "ma_params": [
+        -0.9991196642368494
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        72993.70000000001,
+        74790.60000000002,
+        77937.30000000002
+      ],
+      "last_year": 2024,
+      "last_capacity": 77937.30000000002,
+      "last_renewable": 62.257516129032254,
+      "renewable_slope": 4.741289345063539,
+      "aic": 200.95460218399947,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 939.2909090909102
+    },
+    "GA": {
+      "ar_params": [
+        0.5623512368768457
+      ],
+      "ma_params": [
+        -0.5959489683795223
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        39008.799999999996,
+        40602.4,
+        42546.29999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 42546.29999999999,
+      "last_renewable": 67.5851320754717,
+      "renewable_slope": 3.3077392795883367,
+      "aic": 193.94737499701947,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 116.45454545454545
+    },
+    "HI": {
+      "ar_params": [
+        0.9996551046496243
+      ],
+      "ma_params": [
+        -0.9996636415252411
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        3134.1999999999994,
+        3451.199999999999,
+        3598.499999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 3598.499999999999,
+      "last_renewable": 58.28520547945205,
+      "renewable_slope": 1.2360858736260765,
+      "aic": 144.37590824475475,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 53.645454545454534
+    },
+    "IA": {
+      "ar_params": [
+        0.9992783058709671
+      ],
+      "ma_params": [
+        -0.9803751615523948
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        23809.699999999986,
+        23985.39999999999,
+        24421.399999999994
+      ],
+      "last_year": 2024,
+      "last_capacity": 24421.399999999994,
+      "last_renewable": 51.214046822742475,
+      "renewable_slope": 1.7330576344277981,
+      "aic": 169.93617695345972,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 659.1909090909086
+    },
+    "ID": {
+      "ar_params": [
+        0.9999769112439226
+      ],
+      "ma_params": [
+        -0.9949165799776195
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        5465.200000000002,
+        5509.000000000001,
+        5811.800000000001
+      ],
+      "last_year": 2024,
+      "last_capacity": 5811.800000000001,
+      "last_renewable": 85.41666666666667,
+      "renewable_slope": 0.4648760330578522,
+      "aic": 138.4982531985774,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 76.29999999999994
+    },
+    "IL": {
+      "ar_params": [
+        -0.999901964348606
+      ],
+      "ma_params": [
+        0.9983645425586974
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        48977.3,
+        50156.100000000006,
+        50525.600000000006
+      ],
+      "last_year": 2024,
+      "last_capacity": 50525.600000000006,
+      "last_renewable": 67.36811881188119,
+      "renewable_slope": 4.426719891989199,
+      "aic": 189.53117944153038,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -33.24545454545428
+    },
+    "IN": {
+      "ar_params": [
+        -0.9245809009516305
+      ],
+      "ma_params": [
+        0.9991567840430736
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        29563.2,
+        29152.0,
+        30547.300000000003
+      ],
+      "last_year": 2024,
+      "last_capacity": 30547.300000000003,
+      "last_renewable": 64.1394685990338,
+      "renewable_slope": 3.447806942365827,
+      "aic": 182.21708278959048,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -24.727272727272727
+    },
+    "KS": {
+      "ar_params": [
+        0.9999808327604864
+      ],
+      "ma_params": [
+        -0.9978630310841172
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        19622.399999999998,
+        20569.59999999999,
+        20555.499999999993
+      ],
+      "last_year": 2024,
+      "last_capacity": 20555.499999999993,
+      "last_renewable": 45.65217391304348,
+      "renewable_slope": 2.4835309617918315,
+      "aic": 177.05317071271062,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 473.2363636363627
+    },
+    "KY": {
+      "ar_params": [
+        0.8630853515257892
+      ],
+      "ma_params": [
+        -0.9997624632688799
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        20947.199999999997,
+        21641.3,
+        21628.699999999997
+      ],
+      "last_year": 2024,
+      "last_capacity": 21628.699999999997,
+      "last_renewable": 43.11879310344828,
+      "renewable_slope": 2.5057488679902478,
+      "aic": 181.50826554981722,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -305.2818181818184
+    },
+    "LA": {
+      "ar_params": [
+        -0.03758609386863821
+      ],
+      "ma_params": [
+        0.08520140533950026
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        28525.09999999999,
+        28657.199999999993,
+        28225.09999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 28225.09999999999,
+      "last_renewable": 24.960769230769234,
+      "renewable_slope": 1.7406196129451947,
+      "aic": 188.98332074877777,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -209.07272727272755
+    },
+    "MA": {
+      "ar_params": [
+        -0.05708699202682116
+      ],
+      "ma_params": [
+        -0.12397197128624121
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        14336.999999999987,
+        14483.099999999986,
+        12757.699999999986
+      ],
+      "last_year": 2024,
+      "last_capacity": 12757.699999999986,
+      "last_renewable": 81.48533434650454,
+      "renewable_slope": 2.06709699133128,
+      "aic": 182.35948145390995,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -221.76363636363783
+    },
+    "MD": {
+      "ar_params": [
+        0.12660414690233518
+      ],
+      "ma_params": [
+        -0.05237026026455551
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        13079.399999999998,
+        13152.699999999997,
+        12898.8
+      ],
+      "last_year": 2024,
+      "last_capacity": 12898.8,
+      "last_renewable": 81.21062200956938,
+      "renewable_slope": 4.704382059520969,
+      "aic": 184.37158514525916,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -67.70000000000023
+    },
+    "ME": {
+      "ar_params": [
+        0.23842260410252028
+      ],
+      "ma_params": [
+        0.38708545631873564
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        5369.799999999999,
+        5488.999999999999,
+        5840.899999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 5840.899999999999,
+      "last_renewable": 88.42569620253165,
+      "renewable_slope": 2.2488796727774045,
+      "aic": 147.75748372633225,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 94.61818181818167
+    },
+    "MI": {
+      "ar_params": [
+        -0.9769647598284044
+      ],
+      "ma_params": [
+        0.9993613649040299
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        32645.29999999999,
+        32658.299999999992,
+        33798.899999999994
+      ],
+      "last_year": 2024,
+      "last_capacity": 33798.899999999994,
+      "last_renewable": 53.24606617647059,
+      "renewable_slope": 1.8346507199627142,
+      "aic": 175.92766973923875,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 36.38181818181858
+    },
+    "MN": {
+      "ar_params": [
+        0.9761175829665887
+      ],
+      "ma_params": [
+        -0.9296586248290732
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        20121.999999999993,
+        19412.799999999996,
+        19765.6
+      ],
+      "last_year": 2024,
+      "last_capacity": 19765.6,
+      "last_renewable": 85.01935897435897,
+      "renewable_slope": 2.9737871131301774,
+      "aic": 167.47347745299163,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 207.71818181818162
+    },
+    "MO": {
+      "ar_params": [
+        0.9235341679548833
+      ],
+      "ma_params": [
+        -0.9997184545655878
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        23019.499999999996,
+        23115.199999999993,
+        22260.19999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 22260.19999999999,
+      "last_renewable": 37.992558139534886,
+      "renewable_slope": 2.307267775174752,
+      "aic": 173.48135427930964,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -149.88181818181826
+    },
+    "MS": {
+      "ar_params": [
+        -0.08992941608972596
+      ],
+      "ma_params": [
+        0.3360386052007809
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        16365.800000000003,
+        16487.0,
+        17541.599999999995
+      ],
+      "last_year": 2024,
+      "last_capacity": 17541.599999999995,
+      "last_renewable": 38.114754098360656,
+      "renewable_slope": 3.1635807495183745,
+      "aic": 175.18152686848399,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 0.536363636363438
+    },
+    "MT": {
+      "ar_params": [
+        -0.5205170934225652
+      ],
+      "ma_params": [
+        0.9944989050871696
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        6607.3,
+        6883.5,
+        7403.5
+      ],
+      "last_year": 2024,
+      "last_capacity": 7403.5,
+      "last_renewable": 78.87323943661971,
+      "renewable_slope": 0.7531821947729146,
+      "aic": 161.85388297443507,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 76.39090909090895
+    },
+    "NC": {
+      "ar_params": [
+        0.9219295155810642
+      ],
+      "ma_params": [
+        -0.7973341680462946
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        38555.70000000006,
+        39099.80000000007,
+        39630.50000000007
+      ],
+      "last_year": 2024,
+      "last_capacity": 39630.50000000007,
+      "last_renewable": 86.6527559912854,
+      "renewable_slope": 2.944613387060086,
+      "aic": 167.72873945485077,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 640.1545454545525
+    },
+    "ND": {
+      "ar_params": [
+        0.472319190680704
+      ],
+      "ma_params": [
+        0.9937336758893034
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        9875.2,
+        9875.2,
+        10162.400000000001
+      ],
+      "last_year": 2024,
+      "last_capacity": 10162.400000000001,
+      "last_renewable": 70.0,
+      "renewable_slope": 1.4229249011857705,
+      "aic": 153.28203375631568,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 299.09090909090924
+    },
+    "NE": {
+      "ar_params": [
+        0.5985799057777382
+      ],
+      "ma_params": [
+        0.029291264318792795
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        11353.099999999999,
+        11347.7,
+        11435.9
+      ],
+      "last_year": 2024,
+      "last_capacity": 11435.9,
+      "last_renewable": 46.084923076923076,
+      "renewable_slope": 2.1050325326847066,
+      "aic": 155.35078215231886,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 228.1363636363638
+    },
+    "NH": {
+      "ar_params": [
+        0.6895716251724278
+      ],
+      "ma_params": [
+        -0.9978972221276582
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        4713.8,
+        4730.3,
+        4730.3
+      ],
+      "last_year": 2024,
+      "last_capacity": 4730.3,
+      "last_renewable": 62.806666666666665,
+      "renewable_slope": 0.13784946236559134,
+      "aic": 119.9453919278796,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -0.6454545454545785
+    },
+    "NJ": {
+      "ar_params": [
+        -0.7104491802204815
+      ],
+      "ma_params": [
+        0.9986699197311849
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        18161.5,
+        18288.199999999993,
+        18047.19999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 18047.19999999999,
+      "last_renewable": 81.66529702970297,
+      "renewable_slope": 2.3160673527245774,
+      "aic": 171.91317808414234,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -253.00000000000034
+    },
+    "NM": {
+      "ar_params": [
+        0.9999774068385059
+      ],
+      "ma_params": [
+        -0.9977387752215364
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        10847.499999999998,
+        11344.1,
+        12932.300000000001
+      ],
+      "last_year": 2024,
+      "last_capacity": 12932.300000000001,
+      "last_renewable": 81.34482758620689,
+      "renewable_slope": 2.0712234293811993,
+      "aic": 181.24821264306888,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 383.72727272727275
+    },
+    "NV": {
+      "ar_params": [
+        0.9999912968374534
+      ],
+      "ma_params": [
+        -0.9984842189368303
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        14959.500000000002,
+        16011.500000000002,
+        18204.2
+      ],
+      "last_year": 2024,
+      "last_capacity": 18204.2,
+      "last_renewable": 77.459375,
+      "renewable_slope": 1.4686821847507325,
+      "aic": 180.37773511006912,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 529.1363636363635
+    },
+    "NY": {
+      "ar_params": [
+        -0.0517566952762348
+      ],
+      "ma_params": [
+        0.0688043073650235
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        42585.99999999998,
+        42986.49999999999,
+        44066.70000000004
+      ],
+      "last_year": 2024,
+      "last_capacity": 44066.70000000004,
+      "last_renewable": 77.103665377176,
+      "renewable_slope": 2.1142389400126333,
+      "aic": 175.7499788671895,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 62.90909090909422
+    },
+    "OH": {
+      "ar_params": [
+        0.5539445754649919
+      ],
+      "ma_params": [
+        -0.6501151523664562
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        30100.199999999993,
+        31727.99999999998,
+        33145.09999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 33145.09999999999,
+      "last_renewable": 43.21678391959799,
+      "renewable_slope": 2.691402125034573,
+      "aic": 197.6906902750255,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -228.42727272727313
+    },
+    "OK": {
+      "ar_params": [
+        0.9699536118732341
+      ],
+      "ma_params": [
+        -0.8611756125136373
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        33321.2,
+        33980.399999999994,
+        34436.79999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 34436.79999999999,
+      "last_renewable": 66.19093525179856,
+      "renewable_slope": 1.82155355435931,
+      "aic": 167.64019177584282,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 837.9545454545452
+    },
+    "OR": {
+      "ar_params": [
+        0.9997656628637842
+      ],
+      "ma_params": [
+        -0.986758858568709
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        17974.70000000001,
+        18205.00000000001,
+        18441.500000000007
+      ],
+      "last_year": 2024,
+      "last_capacity": 18441.500000000007,
+      "last_renewable": 86.22989436619719,
+      "renewable_slope": 1.0372500437550087,
+      "aic": 151.53016977404707,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 206.2818181818192
+    },
+    "PA": {
+      "ar_params": [
+        -0.9267260793426794
+      ],
+      "ma_params": [
+        0.9998952055456588
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        53085.2,
+        52326.29999999999,
+        52838.399999999994
+      ],
+      "last_year": 2024,
+      "last_capacity": 52838.399999999994,
+      "last_renewable": 41.53846153846154,
+      "renewable_slope": 1.0094253572514444,
+      "aic": 198.87044689507468,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 486.7090909090912
+    },
+    "RI": {
+      "ar_params": [
+        0.9849090523824591
+      ],
+      "ma_params": [
+        -0.8548447079351846
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        2323.6000000000004,
+        2472.6000000000004,
+        2505.8
+      ],
+      "last_year": 2024,
+      "last_capacity": 2505.8,
+      "last_renewable": 87.37864077669903,
+      "renewable_slope": 4.408159262528195,
+      "aic": 123.93168420411052,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 42.17272727272726
+    },
+    "SC": {
+      "ar_params": [
+        0.9999486269531669
+      ],
+      "ma_params": [
+        -0.9970740754798317
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        26231.1,
+        26377.399999999998,
+        26838.199999999997
+      ],
+      "last_year": 2024,
+      "last_capacity": 26838.199999999997,
+      "last_renewable": 72.0887081339713,
+      "renewable_slope": 3.1474517275942278,
+      "aic": 161.4969556474223,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 172.6727272727264
+    },
+    "SD": {
+      "ar_params": [
+        0.8291081274408395
+      ],
+      "ma_params": [
+        -0.4993316064700434
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        6755.499999999999,
+        7232.900000000001,
+        7661.399999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 7661.399999999999,
+      "last_renewable": 60.318867924528305,
+      "renewable_slope": 1.9022662300535378,
+      "aic": 167.12906597498664,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 298.17272727272723
+    },
+    "TN": {
+      "ar_params": [
+        0.18857448812636243
+      ],
+      "ma_params": [
+        -0.3775644736773263
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        24161.5,
+        23425.1,
+        23356.999999999993
+      ],
+      "last_year": 2024,
+      "last_capacity": 23356.999999999993,
+      "last_renewable": 71.26436781609195,
+      "renewable_slope": 1.327063740856844,
+      "aic": 174.64989763642032,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -78.30909090909171
+    },
+    "TX": {
+      "ar_params": [
+        0.9999535470939016
+      ],
+      "ma_params": [
+        -0.9978576804050381
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        159405.59999999992,
+        165556.99999999994,
+        179581.1999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 179581.1999999999,
+      "last_renewable": 47.15926211453745,
+      "renewable_slope": 0.761322997569383,
+      "aic": 221.5232521254919,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 5485.445454545445
+    },
+    "UT": {
+      "ar_params": [
+        0.7967153850822565
+      ],
+      "ma_params": [
+        -0.547044165035352
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        10444.000000000002,
+        10117.400000000003,
+        10686.400000000001
+      ],
+      "last_year": 2024,
+      "last_capacity": 10686.400000000001,
+      "last_renewable": 73.13024193548387,
+      "renewable_slope": 1.954125890238793,
+      "aic": 168.3006556435306,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 237.26363636363658
+    },
+    "VA": {
+      "ar_params": [
+        0.8712810618325748
+      ],
+      "ma_params": [
+        -0.8363626487652982
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        30856.499999999993,
+        29789.4,
+        30798.10000000001
+      ],
+      "last_year": 2024,
+      "last_capacity": 30798.10000000001,
+      "last_renewable": 61.81220833333334,
+      "renewable_slope": 3.85601454056696,
+      "aic": 193.45290457944208,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 384.36363636363734
+    },
+    "VT": {
+      "ar_params": [
+        0.17991425660088145
+      ],
+      "ma_params": [
+        -0.9993442023352046
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        888.9000000000003,
+        904.5000000000002,
+        912.3000000000003
+      ],
+      "last_year": 2024,
+      "last_capacity": 912.3000000000003,
+      "last_renewable": 87.24694915254237,
+      "renewable_slope": 0.6651771956856695,
+      "aic": 148.26834002542898,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -29.499999999999947
+    },
+    "WA": {
+      "ar_params": [
+        0.24627675128667426
+      ],
+      "ma_params": [
+        0.06552867556707029
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        31629.6,
+        31458.3,
+        31660.6
+      ],
+      "last_year": 2024,
+      "last_capacity": 31660.6,
+      "last_renewable": 74.04633802816902,
+      "renewable_slope": 0.2925857537569915,
+      "aic": 147.5673065263359,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 34.1000000000002
+    },
+    "WI": {
+      "ar_params": [
+        -0.00021615822102905269
+      ],
+      "ma_params": [
+        -0.00024881921419315557
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        18136.499999999993,
+        19095.99999999999,
+        18820.499999999985
+      ],
+      "last_year": 2024,
+      "last_capacity": 18820.499999999985,
+      "last_renewable": 64.75696,
+      "renewable_slope": 2.200752894461861,
+      "aic": 180.6153309358561,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -68.2363636363645
+    },
+    "WV": {
+      "ar_params": [
+        -0.999987690714691
+      ],
+      "ma_params": [
+        0.9999814030655311
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        15699.399999999998,
+        15699.399999999998,
+        15878.599999999997
+      ],
+      "last_year": 2024,
+      "last_capacity": 15878.599999999997,
+      "last_renewable": 59.648,
+      "renewable_slope": 1.4444898989898995,
+      "aic": 170.0591795601365,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": -114.9090909090914
+    },
+    "WY": {
+      "ar_params": [
+        0.03756250514363448
+      ],
+      "ma_params": [
+        0.39294488655444443
+      ],
+      "sigma2": 1.0,
+      "last_values": [
+        11391.4,
+        11105.0,
+        11755.099999999999
+      ],
+      "last_year": 2024,
+      "last_capacity": 11755.099999999999,
+      "last_renewable": 65.60101449275362,
+      "renewable_slope": 0.6851362148837604,
+      "aic": 168.94589881368125,
+      "r_squared": 0.0,
+      "n_observations": 12,
+      "capacity_trend": 257.01818181818174
+    }
+  }
+}
